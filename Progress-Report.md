@@ -37,9 +37,13 @@
       * **Data Download**
          - [ ] [GET] /download/{format}/{job_id}
 
-[GET] /users/{user_id}/jobs
-
 2. A general short description of the driver / system overview
+
+   This backend is primarily used as a testing/reference backend. As for version v0.1.1 we support the API v0.0.1 and processes for use case 1 are implemented, as well as a small Sentinel 2 imagery collection (see `/processes/sentinel2_subset` for reference). The data and the services are hosted on one machine and also the calculation is not distributed. At the current state this backend is purely for testing and for reference.
+
+   You can run it as a local server on you own localhost machine or you deploy the server via Docker on a remote machine.
+
+   The data is managed on the filesystem/in-memory. We use the `raster` package for loading, referencing and processing. Also GDAL and `rgdal` is used to extract metadata from images and prepare the output files after executing jobs.
 
 3. Programming language and libraries/packages/dependencies used
    * R (developed with version >= 3.3)
