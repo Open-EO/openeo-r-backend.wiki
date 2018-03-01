@@ -51,6 +51,19 @@
 
 4. Special requirements / system configurations for using the driver
 5. Public URI to reach the openEO driver
+   * none yet, you can run it on your localhost
+
 6. Installation instructions
+
+   Install the package by using install_github from the devtools package. The package contains a set of example data in inst/extdata, so it might take some more time to install as usual. The data can be found in the packages install directory under /extdata.
+
+```R
+library(devtools)
+install_github(repo="Open-EO/openeo-r-backend",ref="master")
+```
+
+   Alternatively you can use the docker-compose.yml to create the server, if you have a Docker instance at hand. Download the repository from github (currently docker-compose is only available on the develop-branch), open a linux shell or a windows powershell, change into the directory in which you downloaded the repository and type:
+`docker-compose up -d`. That's it! Building the docker image, however, will take some time, since there are a lot of R packages that need to be downloaded for the server.
+
 7. Working REST sample queries to the backend
 8. ...
