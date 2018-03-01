@@ -6,12 +6,12 @@
       * **API information**
          - [x] [GET] /capabilities 
       * **EO Data Discovery**
-	 - [x] [GET] /data 
-	 - [ ] [GET] /data/opensearch
+         - [x] [GET] /data 
+         - [ ] [GET] /data/opensearch
          - [x] [GET] /data/{product_id}
       * **Process Discovery**
-	 - [x] [GET] /processes
-	 - [ ] [GET] /processes/opensearch
+         - [x] [GET] /processes
+         - [ ] [GET] /processes/opensearch
          - [x] [GET] /processes/{process_id}
       * **UDF**
          - [ ] [GET] /udf
