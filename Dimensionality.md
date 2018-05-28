@@ -1,0 +1,15 @@
+While developing a prototypical UDF processing, we encountered that it is necessary to provide meta data to dimensions. The very basic would be to define the existance of various dimensions.
+
+# Dimensions
+Currently we support the following dimension existance:
+
+| space | time | band | raster | feature|
+|- | - | - | - | - |
+| Whether or not the data structure contains a spatial component | Whether or not the data structure has a temporal component | Whether or not spectral bands are considered as a dimension | whether or not the data is organized in a cellular way (grid) | whether or not the data structure contains spatial features |
+
+Especially the last two dimensions `raster` and `feature` are important to define if the data is image data, spatial feature (like a Shapefile) or if it is a vector or a simple value. Rasters and spatial features, however, describe naturally spatial data in our cases, hence there might be some redundancies.
+
+# Export Dimensionality from the OpenEO R back-end
+`code` will encode the dimensionality into a binary code string. This means the string will only contain concatenated 0 and 1. The order of the dimensions is assumed as the table above. For example "11110" will describe a spatio-temporal multiband raster dataset.
+
+The binary string then needs to be exported into a, yet to specify, format to be read and interpreted by the UDF.
