@@ -6,6 +6,7 @@
 | Back-end version | v0.2.0-poc |
 
 Implemented Endpoints:
+
    * **API information**
       - [x] [GET] /capabilities
       - [x] [GET] /capabilities/output_formats
@@ -18,12 +19,12 @@ Implemented Endpoints:
       - [x] [GET] /processes
       - [ ] [GET] /processes/opensearch
       - [x] [GET] /processes/{process_id}
-    * **Service Discovery**
+   * **Service Discovery**
       - [ ] [GET] /services/types
-    * **UDF**
+   * **UDF**
       - [ ] [GET] /udf_runtimes
       - [ ] [GET] /udf_runtimes/{lang}/{udf_type}
-    * **User Content**
+   * **User Content**
       - [x] [GET] /users/{user_id}/process_graphs
       - [x] [POST] /users/{user_id}/process_graphs
       - [x] [GET] /users/{user_id}/process_graphs/{process_graph_id}
@@ -36,10 +37,10 @@ Implemented Endpoints:
       - [x] [GET] /users/{user_id}/jobs
       - [ ] [GET] /users/{user_id}/services
       - [x] [GET] /users/{user_id}/credits
-    * **Authentication**
+   * **Authentication**
       - [x] [GET] /auth/login
       - [ ] [POST] /auth/register
-    * **Job Management**
+   * **Job Management**
       - [x] [POST] /execute
       - [ ] [POST] /services
       - [x] [POST] /jobs
